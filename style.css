@@ -1,0 +1,52 @@
+body{
+    background-color:#f3e5d3;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Sayfayı ortalar */
+.container{
+    width: 700px;
+    margin: auto;
+}
+
+/* Başlık */
+h1{
+    text-align: center;
+    font-style: italic;
+    color:#6b2d13;
+}
+
+/* Açıklama yazısı */
+.description{
+    text-align: center;
+}
+
+/* Tarif yazarı */
+.author{
+    margin-top:20px;
+}
+
+/* Üst bilgi satırı */
+.info{
+    text-align:center;
+    margin:20px 0;
+}
+
+.info span{
+    margin:0 15px;
+    border-bottom:2px solid brown;
+    padding-bottom:3px;
+}
+
+/* Alt başlıklar */
+h2{
+    color:#6b2d13;
+    text-decoration: underline;
+}
+
+/* Afiyet olsun sağ altta */
+.afiyet{
+    text-align:right;
+    font-size:22px;
+    margin-top:40px;
+}
